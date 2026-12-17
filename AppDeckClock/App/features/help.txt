@@ -1,0 +1,6 @@
+features - what the app does; uses adapters and core, no QML.
+backend: the object the UI reads (connect, auth, screen data, settings).
+alarm_list: 8 alarms owned by the clock. shortcut_list: 7 tiles, icons, launch.
+firmware_upload: OTA over TCP.
+music_feed: song, cover, volume and media keys.
+

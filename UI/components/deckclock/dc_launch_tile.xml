@@ -1,0 +1,13 @@
+<component>
+	<api>
+		<prop name="icon" type="string" default="&#xF0AC;" />
+		<prop name="title" type="string" default="Browser" />
+	</api>
+
+	<!-- Quick launch tile. -->
+	<view extends="dc_box" width="104" height="112">
+		<lv_image src="dc_tile" />
+		<lv_label align="top_mid" y="24" text="$icon" style_text_font="dc_icon_34" style_text_color="0xDFE2E7" />
+		<lv_label align="top_mid" y="74" text="$title" style_text_font="dc_11" style_text_color="0xF2F4F7" />
+	</view>
+</component>

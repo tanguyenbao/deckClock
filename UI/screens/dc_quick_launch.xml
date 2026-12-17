@@ -1,0 +1,31 @@
+<screen>
+	<!-- Translated from the Stitch HTML: Obsidian Quick Launch v2. -->
+	<view
+		scrollable="false"
+		style_pad_all="0"
+		style_border_width="0"
+		style_radius="0"
+		style_bg_color="0x050607"
+		style_bg_opa="100%"
+		style_text_color="0xF2F4F7"
+		style_text_font="dc_14"
+	>
+		<lv_image src="dc_bg" />
+		<lv_label x="12" y="16" text="Quick launch" style_text_font="dc_14" style_text_color="0xF2F4F7" />
+		<dc_clock x="388" y="15" />
+		<dc_launch_tile x="12" y="52" icon="&#xF0AC;" title="Browser" />
+		<dc_launch_tile x="124" y="52" icon="&#xF120;" title="Terminal" />
+		<dc_launch_tile x="236" y="52" icon="&#xF07B;" title="Files" />
+		<dc_launch_tile x="348" y="52" icon="&#xF121;" title="VS Code" />
+		<dc_launch_tile x="12" y="172" icon="&#xF001;" title="Spotify" />
+		<dc_launch_tile x="124" y="172" icon="&#xF075;" title="Discord" />
+		<dc_launch_tile x="236" y="172" icon="&#xF11B;" title="Steam" />
+		<dc_launch_tile x="348" y="172" icon="&#xF017;" title="Alarm">
+			<screen_create_event screen="dc_alarm" />
+		</dc_launch_tile>
+		<dc_box x="472" y="136" width="4" height="48" style_bg_color="0x15171B" style_bg_opa="100%" style_border_width="1" style_border_color="0x44474A" style_radius="2" />
+		<dc_box x="472" y="136" width="4" height="24" style_bg_color="0xE9EBEF" style_bg_opa="100%" style_radius="2" />
+		<dc_box x="204" y="308" width="72" height="4" style_bg_color="0x15171B" style_bg_opa="100%" style_border_width="1" style_border_color="0x44474A" style_radius="2" />
+		<dc_box x="253" y="308" width="24" height="4" style_bg_color="0xE9EBEF" style_bg_opa="100%" style_radius="2" />
+	</view>
+</screen>

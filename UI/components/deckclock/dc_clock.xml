@@ -1,0 +1,7 @@
+<component>
+	<!-- Small header clock. -->
+	<view extends="dc_box" width="84" height="28">
+		<lv_label x="0" y="0" text="21:45" style_text_font="dc_22" style_text_color="0xF2F3F5" />
+		<lv_label x="63" y="8" text=":59" style_text_font="dc_12" style_text_color="0x9CA1AA" />
+	</view>
+</component>

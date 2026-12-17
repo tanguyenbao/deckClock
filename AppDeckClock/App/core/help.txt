@@ -1,0 +1,1 @@
+core - pure logic, no UI, no Windows calls. core_proto: proto_link line codec.

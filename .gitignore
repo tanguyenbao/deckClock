@@ -1,0 +1,11 @@
+# Local, private and generated files
+.agent/
+.document/
+AppDeckClock_Backup/
+build/
+.qtcreator/
+.vscode/
+*.user
+managed_components/
+sdkconfig
+sdkconfig.old

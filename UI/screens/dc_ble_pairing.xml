@@ -1,0 +1,38 @@
+<screen>
+	<!-- Stitch: Obsidian BLE Pairing. -->
+	<view
+		scrollable="false"
+		style_pad_all="0"
+		style_border_width="0"
+		style_radius="0"
+		style_bg_color="0x050607"
+		style_bg_opa="100%"
+		style_text_color="0xF2F3F5"
+		style_text_font="dc_14"
+	>
+		<lv_image src="dc_bg" />
+		<dc_box x="16" y="12" width="32" height="32" style_radius="3" style_bg_color="0x1E2025" style_bg_opa="100%" style_border_width="1" style_border_color="0x5C606A">
+			<lv_label align="center" text="&#xF053;" style_text_font="dc_icon_16" />
+			<screen_create_event screen="dc_desk_clock" />
+		</dc_box>
+		<lv_label x="56" y="19" text="BLE Pairing / Provisioning" style_text_font="dc_14" style_text_color="0xF2F3F5" />
+		<lv_label x="423" y="20" text="v1.0.4" style_text_font="dc_12" style_text_color="0x9CA1AA" />
+		<dc_box x="204" y="108" width="72" height="47" style_radius="10" style_bg_color="0x1E2025" style_bg_opa="100%" style_border_width="1" style_border_color="0x5C606A">
+			<lv_label align="center" text="&#xF293;" style_text_font="dc_icon_34" />
+		</dc_box>
+		<lv_label x="0" y="165" text="Bluetooth mode" style_text_font="dc_18" style_text_color="0xF2F3F5" width="480" style_text_align="center" />
+		<lv_label x="0" y="191" text="Wi-Fi off &#xB7; Advertising as DeckClock-A1B2" style_text_font="dc_12" style_text_color="0x9CA1AA" width="480" style_text_align="center" />
+		<dc_box x="165" y="216" width="150" height="22" style_radius="11" style_border_width="1" style_border_color="0x5C606A">
+			<lv_label align="center" text="Waiting for connection..." style_text_font="dc_11" />
+		</dc_box>
+		<dc_box x="140" y="251" width="83" height="33" style_radius="4" style_bg_color="0x17191E" style_bg_grad_color="0x0A0B0E" style_bg_grad_dir="ver" style_bg_opa="100%" style_border_width="1" style_border_color="0x5C606A">
+			<lv_label align="center" text="Exit BLE" style_text_font="dc_12" />
+			<screen_create_event screen="dc_desk_clock" />
+		</dc_box>
+		<dc_box x="235" y="251" width="105" height="33" style_radius="4" style_bg_color="0xF4F5F7" style_bg_grad_color="0xA9AEB8" style_bg_grad_dir="ver" style_bg_opa="100%" style_text_color="0x111317">
+			<lv_label align="center" text="Change Wi-Fi" style_text_font="dc_12" />
+			<screen_create_event screen="dc_wifi_qr" />
+		</dc_box>
+		<lv_label x="0" y="294" text="Scan and pair from the PC app, then set Wi-Fi in its BLE terminal." style_text_font="dc_11" style_text_color="0x9CA1AA" width="480" style_text_align="center" />
+	</view>
+</screen>

@@ -1,0 +1,2 @@
+4_app - boot, screen tracking (app_ui) and features/<name>/ (each with help.txt).
+Depends on 3_service, 2_protocol, ui.

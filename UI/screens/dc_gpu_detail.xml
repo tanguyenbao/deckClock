@@ -1,0 +1,29 @@
+<screen>
+	<!-- Translated from the Stitch HTML: Obsidian GPU Detail (480x320). -->
+	<view
+		scrollable="false"
+		style_pad_all="0"
+		style_border_width="0"
+		style_radius="0"
+		style_bg_color="0x050607"
+		style_bg_opa="100%"
+		style_text_color="0xF2F3F5"
+		style_text_font="dc_14"
+	>
+		<lv_image src="dc_bg" />
+		<!-- Back arrow to PC Performance. -->
+		<dc_box x="12" y="14" width="36" height="36" style_radius="7" style_bg_color="0x1E2025" style_bg_opa="100%" style_border_width="1" style_border_color="0x5C606A">
+			<lv_label align="center" text="&#xF060;" style_text_font="dc_icon_16" />
+			<screen_create_event screen="dc_pc_performance" />
+		</dc_box>
+		<lv_label x="56" y="14" text="GPU" style_text_font="dc_18" style_text_color="0xF2F3F5" />
+		<lv_label x="56" y="37" text="NVIDIA GeForce RTX 4070" style_text_font="dc_11" style_text_color="0xA3AAB4" />
+		<dc_clock clickable="false" x="388" y="21" />
+		<dc_gpu_value clickable="false" x="12" y="59" title="TEMPERATURE" value="64&#xB0;C" />
+		<dc_gpu_bar clickable="false" x="167" y="59" title="LOAD" value="41%" percent="41" title_y="13" value_y="12" value_font="dc_14" />
+		<dc_gpu_bar clickable="false" x="321" y="59" title="VRAM" value="5.2 / 12 GB" percent="43" title_y="11" value_y="11" value_font="dc_11" />
+		<dc_gpu_value clickable="false" x="12" y="188" title="CORE CLOCK" value="2475 MHz" />
+		<dc_gpu_value clickable="false" x="167" y="188" title="FAN" value="38%" />
+		<dc_gpu_value clickable="false" x="321" y="188" title="POWER" value="142 W" />
+	</view>
+</screen>

@@ -1,0 +1,6 @@
+<component>
+	<!-- Bare lv_obj for absolute positioning: no theme style, no scrolling. -->
+	<view extends="lv_obj" scrollable="false">
+		<remove_style_all />
+	</view>
+</component>

@@ -1,0 +1,46 @@
+<screen>
+	<!-- Mockup, approved 2026-12-17. app_alarm.c builds this list on top of the dc_alarm header. -->
+	<view
+		scrollable="false"
+		style_pad_all="0"
+		style_border_width="0"
+		style_radius="0"
+		style_bg_color="0x121317"
+		style_bg_opa="100%"
+		style_text_color="0xF2F3F5"
+		style_text_font="dc_14"
+	>
+		<dc_box x="13" y="9" width="40" height="40" style_radius="7" style_bg_color="0x1E2025" style_bg_opa="100%" style_border_width="1" style_border_color="0x5C606A">
+			<lv_label align="center" text="&#xF060;" style_text_font="dc_icon_16" />
+		</dc_box>
+		<lv_label x="150" y="19" width="180" text="Alarm" style_text_font="dc_18" style_text_align="center" />
+		<lv_label x="380" y="21" width="86" text="5 / 8" style_text_font="dc_12" style_text_color="0x9CA1AA" style_text_align="right" />
+		<dc_box x="0" y="56" width="480" height="264" scrollable="true" flex_flow="column" style_pad_row="0" style_width-scrollbar="4" style_radius-scrollbar="2" style_bg_color-scrollbar="0x6F7681" style_bg_opa-scrollbar="100%">
+			<dc_box width="480" height="58" style_border_width="1" style_border_color="0x2E3138" style_border_side="bottom">
+				<lv_label x="16" y="6" text="06:30" style_text_font="dc_22" />
+				<lv_label x="17" y="35" width="370" long_mode="dots" height="18" text="Đi làm · Mon &#x2013; Fri" style_text_font="dc_12" style_text_color="0x9CA1AA" />
+				<lv_switch x="413" y="14" width="52" height="30" checked="true" />
+			</dc_box>
+			<dc_box width="480" height="58" style_border_width="1" style_border_color="0x2E3138" style_border_side="bottom">
+				<lv_label x="16" y="6" text="08:00" style_text_font="dc_22" />
+				<lv_label x="17" y="35" width="370" long_mode="dots" height="18" text="Cuối tuần · Weekend" style_text_font="dc_12" style_text_color="0x9CA1AA" />
+				<lv_switch x="413" y="14" width="52" height="30" checked="false" />
+			</dc_box>
+			<dc_box width="480" height="58" style_border_width="1" style_border_color="0x2E3138" style_border_side="bottom">
+				<lv_label x="16" y="6" text="12:00" style_text_font="dc_22" />
+				<lv_label x="17" y="35" width="370" long_mode="dots" height="18" text="Uống thuốc · Every day" style_text_font="dc_12" style_text_color="0x9CA1AA" />
+				<lv_switch x="413" y="14" width="52" height="30" checked="true" />
+			</dc_box>
+			<dc_box width="480" height="58" style_border_width="1" style_border_color="0x2E3138" style_border_side="bottom">
+				<lv_label x="16" y="6" text="17:45" style_text_font="dc_22" />
+				<lv_label x="17" y="35" width="370" long_mode="dots" height="18" text="Đón con · Mon &#x2013; Fri" style_text_font="dc_12" style_text_color="0x9CA1AA" />
+				<lv_switch x="413" y="14" width="52" height="30" checked="true" />
+			</dc_box>
+			<dc_box width="480" height="58" style_border_width="1" style_border_color="0x2E3138" style_border_side="bottom">
+				<lv_label x="16" y="6" text="22:00" style_text_font="dc_22" />
+				<lv_label x="17" y="35" width="370" long_mode="dots" height="18" text="Ngủ sớm · Every day" style_text_font="dc_12" style_text_color="0x9CA1AA" />
+				<lv_switch x="413" y="14" width="52" height="30" checked="false" />
+			</dc_box>
+		</dc_box>
+	</view>
+</screen>

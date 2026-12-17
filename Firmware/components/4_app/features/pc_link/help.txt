@@ -1,0 +1,3 @@
+pc_link - the TCP session with the PC app (protocol 3): hello, "auth <token>", then every
+frame goes to its feature. Nothing is read or sent before the token matches.
+CLI: token (answers "token <hex>"; serial or the encrypted BLE terminal)

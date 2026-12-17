@@ -1,0 +1,20 @@
+<screen>
+	<!-- Shown while the PC app sends names and icons. No keys, no gestures; the time stays. -->
+	<view
+		scrollable="false"
+		style_pad_all="0"
+		style_border_width="0"
+		style_radius="0"
+		style_bg_color="0x050607"
+		style_bg_opa="100%"
+		style_text_color="0xF2F4F7"
+		style_text_font="dc_14"
+	>
+		<lv_image src="dc_bg" />
+		<lv_label x="0" y="48" width="480" text="15:47" style_text_align="center" style_text_font="dc_time" style_text_color="0xF2F4F7" />
+		<lv_label x="0" y="160" width="480" text="Sunday, 06 Dec 2026" style_text_align="center" style_text_font="dc_16" style_text_color="0xA3AAB4" />
+		<lv_spinner x="216" y="200" width="48" height="48" />
+		<!-- Code cycles "Connecting." / ".." / "..."; left edge fixed so the word does not shift. -->
+		<lv_label x="196" y="264" text="Connecting..." style_text_font="dc_16" style_text_color="0xA3AAB4" />
+	</view>
+</screen>

@@ -1,0 +1,3 @@
+pc_stats - PC Performance and GPU Detail tiles, fed by the "pc" and "gpu"
+frames of the PC app. Data older than 10 s shows as "--".
+CLI: none; send frames over the link to test.

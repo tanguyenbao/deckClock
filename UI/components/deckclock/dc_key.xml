@@ -1,0 +1,11 @@
+<component>
+	<api>
+		<prop name="icon" type="string" default="&#xF04B;" />
+	</api>
+
+	<!-- Dark media key, 48x48. -->
+	<view extends="dc_box" width="48" height="48" style_text_color="0xDFE2E7">
+		<lv_image src="dc_key_dark" />
+		<lv_label align="center" text="$icon" style_text_font="dc_icon_16" />
+	</view>
+</component>

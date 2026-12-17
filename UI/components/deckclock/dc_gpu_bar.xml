@@ -1,0 +1,17 @@
+<component>
+	<api>
+		<prop name="title" type="string" default="LOAD" />
+		<prop name="value" type="string" default="41%" />
+		<prop name="percent" type="int" default="41" />
+		<prop name="title_y" type="int" default="13" />
+		<prop name="value_y" type="int" default="12" />
+		<prop name="value_font" type="font" default="dc_14" />
+	</api>
+
+	<!-- GPU tile: corner value and bar. -->
+	<view extends="dc_box" width="146" height="120" style_radius="4" style_bg_color="0x15171B" style_bg_grad_color="0x0C0D10" style_bg_grad_dir="ver" style_bg_opa="100%" style_border_width="1" style_border_color="0x6F7681">
+		<lv_label x="8" y="$title_y" text="$title" style_text_font="dc_11" style_text_letter_space="1" style_text_color="0xA3AAB4" />
+		<lv_label x="57" y="$value_y" text="$value" style_text_font="$value_font" style_text_color="0xF2F4F7" width="80" style_text_align="right" />
+		<lv_bar x="8" y="104" width="128" height="6" style_pad_all="1" style_border_width="1" style_border_color="0x6F7681" value="$percent" style_radius="3" style_radius-indicator="3" style_bg_color="0x15171B" style_bg_opa="100%" style_bg_color-indicator="0xF2F4F7" style_bg_opa-indicator="100%" />
+	</view>
+</component>

@@ -1,0 +1,24 @@
+<component>
+	<api>
+		<prop name="play_icon" type="string" default="&#xF04B;" />
+	</api>
+
+	<!-- Repeat, previous, play/pause, next, Bluetooth. -->
+	<view extends="dc_box" width="480" height="54">
+		<dc_key x="89" y="3" icon="&#xF079;" />
+		<dc_key x="151" y="3" icon="&#xF048;" />
+		<dc_key_primary x="213" y="0" icon="$play_icon" />
+		<dc_key x="281" y="3" icon="&#xF051;" />
+		<!-- Bluetooth: dark when off, white when subject_bt_mode is 1. -->
+		<dc_key x="343" y="3" icon="&#xF293;">
+			<bind_flag_if_eq subject="subject_bt_mode" flag="hidden" ref_value="1" />
+			<subject_set_int_event subject="subject_bt_mode" value="1" trigger="short_clicked" />
+			<screen_create_event screen="dc_ble_pairing" trigger="long_pressed" />
+		</dc_key>
+		<dc_key_light x="343" y="3" icon="&#xF293;">
+			<bind_flag_if_eq subject="subject_bt_mode" flag="hidden" ref_value="0" />
+			<subject_set_int_event subject="subject_bt_mode" value="0" trigger="short_clicked" />
+			<screen_create_event screen="dc_ble_pairing" trigger="long_pressed" />
+		</dc_key_light>
+	</view>
+</component>

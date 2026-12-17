@@ -1,0 +1,5 @@
+# The generated subjects and pointers live in PSRAM.
+[mapping:ui]
+archive: libui.a
+entries:
+    * (extram_bss)

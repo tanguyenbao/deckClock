@@ -1,0 +1,4 @@
+ota - firmware update from the PC app over TCP only. The clock asks "Update firmware?" and
+starts after a touch; writes the other 6 MB slot, checks size, SHA-256 and the image, restarts.
+A new image that does not start cleanly is rolled back.
+CLI: ota (shows the running slot version)

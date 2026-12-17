@@ -1,0 +1,12 @@
+<component>
+	<api>
+		<prop name="title" type="string" default="TEMPERATURE" />
+		<prop name="value" type="string" default="64&#xB0;C" />
+	</api>
+
+	<!-- GPU tile: big value. -->
+	<view extends="dc_box" width="146" height="120" style_radius="4" style_bg_color="0x15171B" style_bg_grad_color="0x0C0D10" style_bg_grad_dir="ver" style_bg_opa="100%" style_border_width="1" style_border_color="0x6F7681">
+		<lv_label x="8" y="10" text="$title" style_text_font="dc_11" style_text_letter_space="1" style_text_color="0xA3AAB4" />
+		<lv_label x="8" y="79" text="$value" style_text_font="dc_24" style_text_color="0xF2F4F7" />
+	</view>
+</component>

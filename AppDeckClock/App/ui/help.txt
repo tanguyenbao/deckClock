@@ -1,0 +1,5 @@
+ui - QML window of DeckClock PC Link (Stitch design, 460x700).
+Public: Main.qml (window). Pages: LinkPage, ShortcutsPage, AlarmsPage, SettingsPage.
+Data: every page reads one "backend" object; DemoBackend.qml is the stand-in until the C++ one exists.
+Preview without building:
+  C:\Qt\6.11.1\msvc2022_64\bin\qml.exe D:\DeckClock\AppDeckClock\App\ui\Main.qml

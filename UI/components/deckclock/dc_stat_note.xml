@@ -1,0 +1,18 @@
+<component>
+	<api>
+		<prop name="icon" type="string" default="&#xF3FD;" />
+		<prop name="title" type="string" default="CPU LOAD" />
+		<prop name="value" type="string" default="32%" />
+		<prop name="note" type="string" default="Optimal" />
+	</api>
+
+	<!-- PC stat tile with a status word. -->
+	<view extends="dc_box" width="146" height="111" style_radius="7" style_bg_color="0x17191E" style_bg_grad_color="0x0A0B0E" style_bg_grad_dir="ver" style_bg_opa="100%" style_border_width="1" style_border_color="0x5C606A">
+		<lv_label x="9" y="9" text="$icon" style_text_font="dc_icon_16" style_text_color="0xF2F3F5" />
+		<lv_label x="130" y="9" text="&#xF054;" style_text_font="dc_icon_16" style_text_color="0x6B6F78" />
+		<lv_label x="9" y="40" text="$title" style_text_font="dc_12" style_text_color="0x9CA1AA" />
+		<lv_label x="9" y="56" text="$value" style_text_font="dc_26" style_text_color="0xF2F3F5" />
+		<dc_box x="9" y="92" width="6" height="6" style_radius="3" style_bg_color="0xC9CCD2" style_bg_opa="100%" />
+		<lv_label x="19" y="87" text="$note" style_text_font="dc_12" style_text_color="0x9CA1AA" />
+	</view>
+</component>

@@ -1,0 +1,1 @@
+2_protocol - proto_link: tab-separated text lines between board and PC app. Pure, no hardware.

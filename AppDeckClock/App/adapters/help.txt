@@ -1,0 +1,5 @@
+adapters - outside world. board_link: TCP 3333 to the clock. system_stats: CPU/RAM/disk (Win32).
+media_session: Windows media session (C++/WinRT, own thread). audio_volume: master volume.
+gpu_stats: NVIDIA (nvml.dll). cpu_temperature: LibreHardwareMonitor web server.
+ble_terminal: reads the token over the clock's BLE terminal (Qt Bluetooth).
+Depends on core only.

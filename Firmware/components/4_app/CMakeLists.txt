@@ -1,0 +1,15 @@
+idf_component_register(SRCS "app_boot.c" "app_ui.c"
+                            "features/clock/app_clock.c"
+                            "features/music/app_music.c"
+                            "features/music/app_music_volume.c"
+                            "features/pc_stats/app_pc_stats.c"
+                            "features/launch/app_launch.c"
+                            "features/alarm/app_alarm.c"
+                            "features/network/app_network.c"
+                            "features/power/app_power.c"
+                            "features/cli/app_cli.c"
+                            "features/ota/app_ota.c"
+                            "features/pc_link/app_pc_link.c"
+                       INCLUDE_DIRS "include"
+                       REQUIRES 3_service 2_protocol ui lvgl__lvgl
+                       PRIV_REQUIRES esp_timer esp_hw_support esp_system heap esp_app_format)

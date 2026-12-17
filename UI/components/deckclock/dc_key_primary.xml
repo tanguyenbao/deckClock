@@ -1,0 +1,11 @@
+<component>
+	<api>
+		<prop name="icon" type="string" default="&#xF04B;" />
+	</api>
+
+	<!-- Silver play/pause key, 54x54. -->
+	<view extends="dc_box" width="54" height="54" style_text_color="0x0D0E11">
+		<lv_image src="dc_key_silver" />
+		<lv_label align="center" text="$icon" style_text_font="dc_icon_16" />
+	</view>
+</component>

@@ -1,0 +1,8 @@
+network - Wi-Fi mode (TCP 3333 to the PC app) or Bluetooth mode (HID media keys
+and BLE terminal). The BT key toggles; long press opens BLE Pairing.
+"Change Wi-Fi" reboots into ESP BLE provisioning and shows the QR code; back,
+success or 5 minutes reboot to normal. Without stored Wi-Fi the board starts in
+Bluetooth mode.
+On connect (TCP, or BLE terminal) and on every screen change or sleep the board
+sends "screen <name> [argument]"; see proto_link.h.
+CLI: screen, wifi, wifi set <ssid> <password>, wifi prov, ble_prov

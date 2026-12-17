@@ -1,0 +1,30 @@
+<screen>
+	<!-- Stitch: Obsidian PC Performance - Maximized. -->
+	<view
+		scrollable="false"
+		style_pad_all="0"
+		style_border_width="0"
+		style_radius="0"
+		style_bg_color="0x050607"
+		style_bg_opa="100%"
+		style_text_color="0xF2F3F5"
+		style_text_font="dc_14"
+	>
+		<lv_image src="dc_bg" />
+		<lv_label x="12" y="12" text="PC" style_text_font="dc_12" style_text_color="0x9CA1AA" />
+		<dc_clock x="393" y="10" />
+		<dc_stat_bar x="12" y="52" icon="&#xF3FD;" title="CPU LOAD" value="32%" percent="32" />
+		<dc_stat_note x="167" y="52" icon="&#xF2C9;" title="CPU TEMP" value="58&#xB0;C" note="Optimal" />
+		<dc_stat_note x="321" y="52" icon="&#xF06D;" title="GPU TEMP" value="64&#xB0;C" note="Normal">
+			<screen_create_event screen="dc_gpu_detail" />
+		</dc_stat_note>
+		<dc_stat_bar x="12" y="172" icon="&#xF0E7;" title="GPU LOAD" value="41%" percent="41">
+			<screen_create_event screen="dc_gpu_detail" />
+		</dc_stat_bar>
+		<dc_stat_bar x="167" y="172" icon="&#xF538;" title="RAM" value="58%" percent="58" />
+		<dc_stat_bar x="321" y="172" icon="&#xF0A0;" title="STORAGE" value="74%" percent="74" />
+		<!-- Page indicator, page 2 of 3. -->
+		<dc_box x="204" y="308" width="72" height="4" style_bg_color="0x15171B" style_bg_opa="100%" style_border_width="1" style_border_color="0x44474A" style_radius="2" />
+		<dc_box x="229" y="308" width="24" height="4" style_bg_color="0xE9EBEF" style_bg_opa="100%" style_radius="2" />
+	</view>
+</screen>

@@ -1,0 +1,2 @@
+3_service - svc_settings, svc_display, svc_time, svc_wifi, svc_ble, svc_link, svc_audio,
+svc_power, svc_console, svc_ota. Depends on 1_driver, 2_protocol.

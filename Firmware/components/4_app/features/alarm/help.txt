@@ -1,0 +1,4 @@
+alarm - 8 alarms with labels, stored on the clock; the PC app edits them while connected.
+Days: bit 0 = Sunday; none set = ring once, then off. Rings up to 60 s; a touch stops it.
+The Alarm screen lists them all (scrolling), with a switch each; add and edit on the PC.
+CLI: alarm list | alarm set <1..8> <HH:MM> | alarm del <1..8> | alarm stop

@@ -1,0 +1,3 @@
+launch - 7 Quick Launch tiles. The PC app sends names (tile) and 48x48 icons (icon_*) after
+login and when its shortcuts are saved; a tap sends "launch <id>". Kept in PSRAM only.
+CLI: tiles

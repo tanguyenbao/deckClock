@@ -1,0 +1,1 @@
+board - pins, I2C addresses, panel geometry (include/board_config.h). Constants only.

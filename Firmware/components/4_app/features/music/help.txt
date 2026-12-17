@@ -1,0 +1,13 @@
+music - media keys (repeat, previous, play/pause, next), track info, turning
+cover, disc seek. Keys go to the PC app over Wi-Fi ("key <name>"), or as BLE
+HID media keys in Bluetooth mode. Frames: see proto_link.h.
+Disc seek: turn a finger on the vinyl (radius 110 px), one turn = 60 s; the
+target shows above the elapsed time, "seek <seconds>" is sent on release.
+Bluetooth mode: the wind key is held while turning, no time is shown.
+Volume: drag up/down starting outside the vinyl, 240 px = 0..100. Wi-Fi mode:
+"volume <n>" every 100 ms at most and on release; it needs a "volume <n> <muted>"
+from the app first, else "Volume --". Bluetooth mode: 50 key taps per 240 px.
+CLI: music            check music: position, length, state, cover, volume
+     music demo       load a demo track (0:30 of 3:20), to try seek without a PC
+     music seek <s>   send "seek <s>" as a released turn would
+     volume [0..100]  set the level as if the app had sent it, or show it

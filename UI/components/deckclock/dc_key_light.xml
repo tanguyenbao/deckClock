@@ -1,0 +1,11 @@
+<component>
+	<api>
+		<prop name="icon" type="string" default="&#xF293;" />
+	</api>
+
+	<!-- White media key, 48x48: the active state of dc_key (Bluetooth mode). -->
+	<view extends="dc_box" width="48" height="48" style_text_color="0x0D0E11">
+		<lv_image src="dc_key_silver" width="48" height="48" inner_align="stretch" />
+		<lv_label align="center" text="$icon" style_text_font="dc_icon_16" />
+	</view>
+</component>

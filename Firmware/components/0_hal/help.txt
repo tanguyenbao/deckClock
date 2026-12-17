@@ -1,0 +1,1 @@
+0_hal - thin wrappers: i2c, pwm, spi LCD bus, i2s. No board facts. Depends on ESP-IDF.

@@ -1,0 +1,34 @@
+<screen>
+	<!-- Stitch: Obsidian Alarm (the "Maximized" copy renders blank there). -->
+	<view
+		scrollable="false"
+		style_pad_all="0"
+		style_border_width="0"
+		style_radius="0"
+		style_bg_color="0x121317"
+		style_bg_opa="100%"
+		style_text_color="0xF2F3F5"
+		style_text_font="dc_14"
+	>
+		<dc_box x="0" y="0" width="480" height="320" style_bg_color="0x121317" style_bg_opa="100%" style_border_width="1" style_border_color="0x44474F" />
+		<dc_box x="13" y="9" width="40" height="40" style_radius="7" style_bg_color="0x1E2025" style_bg_opa="100%" style_border_width="1" style_border_color="0x5C606A">
+			<lv_label align="center" text="&#xF060;" style_text_font="dc_icon_16" />
+			<screen_create_event screen="dc_quick_launch" />
+		</dc_box>
+		<lv_label x="140" y="19" text="Alarm" style_text_font="dc_18" style_text_color="0xF2F3F5" width="180" style_text_align="center" />
+		<dc_box x="406" y="13" width="63" height="32" style_radius="7" style_bg_color="0xF4F5F7" style_bg_grad_color="0xA9AEB8" style_bg_grad_dir="ver" style_bg_opa="100%" style_text_color="0x111317">
+			<lv_label align="center" text="+ New" style_text_font="dc_12" />
+		</dc_box>
+		<lv_label x="16" y="60" text="06:30" style_text_font="dc_22" style_text_color="0xF2F3F5" />
+		<lv_label x="17" y="87" text="Mon &#x2013; Fri" style_text_font="dc_12" style_text_color="0x9CA1AA" />
+		<lv_switch x="413" y="66" width="52" height="30" checked="true" style_radius="100" style_radius-indicator="100" style_radius-knob="100" style_bg_color="0x26282E" style_bg_opa="100%" style_bg_color-indicator-checked="0xE0E2E6" style_bg_opa-indicator-checked="100%" style_bg_color-knob="0xF8F9FA" style_bg_opa-knob="100%" style_pad_all-knob="-3" />
+		<dc_box x="13" y="108" width="456" height="1" style_bg_color="0x2E3138" style_bg_opa="100%" />
+		<lv_label x="16" y="116" text="08:00" style_text_font="dc_22" style_text_color="0xF2F3F5" />
+		<lv_label x="17" y="143" text="Weekend" style_text_font="dc_12" style_text_color="0x9CA1AA" />
+		<lv_switch x="413" y="122" width="52" height="30" checked="false" style_radius="100" style_radius-indicator="100" style_radius-knob="100" style_bg_color="0x26282E" style_bg_opa="100%" style_bg_color-indicator-checked="0xE0E2E6" style_bg_opa-indicator-checked="100%" style_bg_color-knob="0x3A3D44" style_bg_opa-knob="100%" style_pad_all-knob="-3" />
+		<dc_box x="13" y="164" width="456" height="1" style_bg_color="0x2E3138" style_bg_opa="100%" />
+		<lv_label x="16" y="172" text="22:00" style_text_font="dc_22" style_text_color="0xF2F3F5" />
+		<lv_label x="17" y="199" text="Every day" style_text_font="dc_12" style_text_color="0x9CA1AA" />
+		<lv_switch x="413" y="178" width="52" height="30" checked="true" style_radius="100" style_radius-indicator="100" style_radius-knob="100" style_bg_color="0x26282E" style_bg_opa="100%" style_bg_color-indicator-checked="0xE0E2E6" style_bg_opa-indicator-checked="100%" style_bg_color-knob="0xF8F9FA" style_bg_opa-knob="100%" style_pad_all-knob="-3" />
+	</view>
+</screen>

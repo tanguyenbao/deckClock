@@ -1,0 +1,2 @@
+1_driver - one chip or board part per module (drv_bus, drv_backlight, drv_st7796, drv_ft6336,
+drv_tca9554, drv_pcf85063, drv_axp2101, drv_es8311). Depends on 0_hal, board.

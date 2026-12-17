@@ -1,0 +1,6 @@
+power - on battery the screen and backlight go off 30 s after the last touch.
+The CPU and radios stay on (not a deep sleep): the touch INT line is not wired
+in the vendor example. On USB the screen stays on.
+CLI: battery, backlight <0..100>
+"Keep screen on" (PC app or CLI) holds it on, also on battery.
+CLI: keep_on [0|1]

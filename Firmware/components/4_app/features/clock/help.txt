@@ -1,0 +1,3 @@
+clock - time and date on the desk clock and the small header clocks.
+Source: RTC at boot, SNTP when online (written back to the RTC), GMT+7.
+CLI: rtc, sntp

@@ -1,0 +1,21 @@
+<screen>
+	<!-- Mockup of the box app_ota.c draws over any screen before a firmware update. -->
+	<view
+		scrollable="false"
+		style_pad_all="0"
+		style_border_width="0"
+		style_radius="0"
+		style_bg_color="0x121317"
+		style_bg_opa="100%"
+		style_text_color="0xF2F3F5"
+		style_text_font="dc_14"
+	>
+		<lv_label x="20" y="100" width="440" text="Update firmware?&#10;1450 KB from the PC" style_text_font="dc_18" style_text_align="center" />
+		<dc_box x="40" y="200" width="180" height="56" style_radius="7" style_bg_color="0x2E3138" style_bg_opa="100%">
+			<lv_label align="center" text="Cancel" style_text_font="dc_18" />
+		</dc_box>
+		<dc_box x="260" y="200" width="180" height="56" style_radius="7" style_bg_color="0x2E3138" style_bg_opa="100%">
+			<lv_label align="center" text="Update" style_text_font="dc_18" />
+		</dc_box>
+	</view>
+</screen>

@@ -1,0 +1,6 @@
+cli - text commands on the USB serial port and the BLE terminal (not on TCP).
+help | mem | lcd | touch | backlight [0..100] | rtc | sntp | battery | speaker
+wifi | wifi set <ssid> <password> | wifi prov | ble_prov
+alarm list | alarm set <1..8> <HH:MM> | alarm del <n> | alarm stop
+screen | music [demo | seek <s>] | volume [0..100] | token | keep_on [0|1] | tiles | ota
+Every test ends with "check <name>: PASS|FAIL|INFO <detail>".
